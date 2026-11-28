@@ -164,6 +164,7 @@ in
         # qmk: works on macOS, too,
         # but my macOS is not very powerful
         qmk
+        slirp4netns
         # Unfree software; requires config.allowUnfree = true
         slack
         # Unfree software; requires config.allowUnfree = true
