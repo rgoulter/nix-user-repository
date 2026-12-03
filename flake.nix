@@ -18,10 +18,6 @@
       url = "github:cachix/devenv";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    fenix = {
-      url = "github:nix-community/fenix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     # Formerly nix-ai-tools. Provides grok, codex, chatgpt, copilot-cli, claude-code, …
     # Intentionally does NOT follow nixpkgs so binary cache.numtide.com hits.
     llm-agents.url = "github:numtide/llm-agents.nix";
