@@ -33,6 +33,8 @@ jobs:
       - uses: DeterminateSystems/determinate-nix-action@v3
 
       - uses: DeterminateSystems/flake-checker-action@v14
+        with:
+          nixpkgs-keys: nixpkgs-unstable
 
       - name: Run Nix flake check
         # file+file:// reads a file whose contents are the project path.
