@@ -11,7 +11,7 @@
     ...
   }: let
     pkgsUnfree = import ../lib/unfree-pkgs.nix {
-      nixpkgs = inputs.nixpkgs;
+      nixpkgs-unstable = inputs.nixpkgs-unstable;
       inherit system;
     };
     makeEmacsChemacsProfile =

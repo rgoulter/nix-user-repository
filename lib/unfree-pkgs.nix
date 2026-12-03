@@ -1,8 +1,8 @@
 {
-  nixpkgs,
+  nixpkgs-unstable,
   system,
 }:
-import nixpkgs {
+import nixpkgs-unstable {
   inherit system;
   config.allowUnfree = true;
 }
