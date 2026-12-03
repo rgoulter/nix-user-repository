@@ -4,7 +4,6 @@
   camera = import ./camera.nix;
   desktop = import ./desktop.nix;
   keyboards = import ./keyboards.nix;
-  languages = import ./languages.nix;
   offline = import ./offline.nix;
   printing = import ./printing.nix;
   specialisations = import ./specialisations.nix;
