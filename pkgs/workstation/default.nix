@@ -161,6 +161,8 @@ in
         openscad
         photoqt
         pinentry-gnome3
+        # lowPrio yields bin/pinentry{,-curses,-tty} to -gnome3; this adds bin/pinentry-qt
+        (pkgs.lib.lowPrio pinentry-qt)
         # qmk: works on macOS, too,
         # but my macOS is not very powerful
         qmk
