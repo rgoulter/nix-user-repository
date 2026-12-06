@@ -12,7 +12,7 @@
       offline-gpg = import ../tests/offline-gpg.nix {
         inherit lib;
         pkgs = import ../lib/unfree-pkgs.nix {
-          nixpkgs-unstable = inputs.nixpkgs-unstable;
+          nixpkgs = inputs.nixpkgs;
           inherit system;
         };
         offlineModule = self.nixosModules.offline;
@@ -23,12 +23,12 @@
   flake = {
     nixosModules = import ../modules;
 
-    nixosConfigurations.offline = inputs.nixpkgs-unstable.lib.nixosSystem {
+    nixosConfigurations.offline = inputs.nixpkgs.lib.nixosSystem {
       system = null;
       modules = [
         {
           nixpkgs.pkgs = import ../lib/unfree-pkgs.nix {
-            nixpkgs-unstable = inputs.nixpkgs-unstable;
+            nixpkgs = inputs.nixpkgs;
             system = "x86_64-linux";
           };
         }

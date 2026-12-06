@@ -22,6 +22,10 @@
     # Intentionally does NOT follow nixpkgs so binary cache.numtide.com hits.
     llm-agents.url = "github:numtide/llm-agents.nix";
     flake-parts.url = "github:hercules-ci/flake-parts";
+    # Stable side of the split pin: the OS outputs (nixosConfigurations,
+    # checks, ISO) build against this, while user packages stay on
+    # nixpkgs-unstable (see flake-parts.nix).
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     systems.url = "github:nix-systems/default";
     treefmt-nix = {
